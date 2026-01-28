@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Global Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #a47ce4;
+    text-align: center;
+    color: white;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+.categories {
+    background: #ffffff;
+    padding: 20px 0;
+}
+
+.categories ul {
+    width: 100%;
+    height: 100px;
+    list-style: none;
+    display: flex;
+    /* border: 1px solid black; */
+  justify-content: space-evenly;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.categories li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.categories img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+/* Hover Animation */
+.categories li:hover img {
+    transform: scale(1.15);
+}
+
+.categories span {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+    .categories img {
+        width: 50px;
+        height: 50px;
+    }
+
+
+.categories div:hover {
+    color: #222;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero-img img {
+    width: 100%;
+    max-width: 100%;
+    padding: 30px 50px 70px 70px;
+    border-radius: 10px;
+}
+
+/* Sales Section */
+.sales {
+    padding: 40px;
+    text-align: center;
+}
+
+.sales h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th, table td {
+    padding: 15px;
+    border: 1px solid #aaa;
+}
+
+table th {
+    background: #c8b0ff;
+    color: #222;
+}
+
+/* About Section */
+.about {
+    padding: 40px;
+    background: white;
+}
+
+.about h3 {
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+
